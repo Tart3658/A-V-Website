@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal A/V Website</title>
+  </head>
+  <body>
+
+    <header>
+  <h1>Animal Planet</h1>
+</header>
+
+<main>
+
+  <section class="media-card">
+    <!-- MEDIA PAIR 1 -->
+     
+    <video id="video-one" controls>
+      <source src="./media/11304767-hd_1080_1920_30fps.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <!-- 
+      TODO: This button should play video-one and audio-one at the same time.
+      In JavaScript, save this button in a variable called button1.
+    -->
+    <button id="button-one">Play Epic Horse 1</button>
+    <button id="pause-one">Pause</button>
+    <div class="autoplay-container-one">
+        <input class="input" type="checkbox" id="autoplay-one">Autoplay</input>
+    </div>
+    <audio id="audio-one" controls>
+      <source src="./media/dragon-studio-gentle-horse-whinny-499650.mp3" type="audio/mp3">
+      Your browser does not support the audio tag.
+    </audio>
+  </section>
+
+  <section class="media-card">
+    <!-- MEDIA PAIR 2 -->
+
+    <video id="video-two" controls>
+      <source src="./media/15169604_1080_1920_30fps.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <button id="button-two">Play Epic Horse 2</button>
+    <button id="pause-two">Pause</button>
+    <div class="autoplay-container-two">
+        <input class="input" type="checkbox" id="autoplay-two">Autoplay</input>
+    </div>
+
+    <audio id="audio-two" controls>
+      <source src="./media/dragon-studio-horse-snort-364469.mp3" type="audio/mp3">
+      Your browser does not support the audio tag.
+    </audio>
+
+    <audio id="audio-boom" controls>
+      <source src="./media/dragon-studio-thud-sound-effect-405470.mp3" type="audio/mp3">
+    </audio>
+  </section>
+</main>
+
+</body>
+<script src="./script.js"></script> 
+</html>
